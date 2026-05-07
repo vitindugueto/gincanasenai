@@ -1,0 +1,91 @@
+{
+    "turmas": [
+        "9\u00b0 ANO"
+    ],
+    "jogos": [
+        {
+            "equipe1": "1\u00b0 EM",
+            "equipe2": "3\u00b0 EM",
+            "modalidade": "futebol",
+            "vencedor": "3\u00b0 EM"
+        },
+        {
+            "equipe1": "2\u00b0 EM",
+            "equipe2": "9\u00b0 ANO",
+            "modalidade": "volei",
+            "vencedor": "2\u00b0 EM"
+        },
+        {
+            "equipe1": "3\u00b0 EM",
+            "equipe2": "2\u00b0 EM",
+            "modalidade": "volei",
+            "vencedor": "9\u00b0 ANO"
+        },
+        {
+            "equipe1": "3\u00b0 EM",
+            "equipe2": "9\u00b0 ANO",
+            "modalidade": "volei",
+            "vencedor": "9\u00b0 ANO"
+        },
+        {
+            "equipe1": "9\u00b0 ANO",
+            "equipe2": "2\u00b0 EM",
+            "modalidade": "volei",
+            "vencedor": "9\u00b0 ANO"
+        },
+        {
+            "equipe1": "9\u00b0 ANO",
+            "equipe2": "1\u00b0 EM",
+            "modalidade": "futebol",
+            "vencedor": "9\u00b0 ANO"
+        },
+        {
+            "equipe1": "2\u00b0 EM",
+            "equipe2": "3\u00b0 EM",
+            "modalidade": "free fire",
+            "vencedor": "2\u00b0 EM"
+        },
+        {
+            "equipe1": "2\u00b0 EM",
+            "equipe2": "3\u00b0 EM",
+            "modalidade": "free fire",
+            "vencedor": "9\u00b0 ANO"
+        },
+        {
+            "equipe1": "1\u00b0 EM",
+            "equipe2": "2\u00b0 EM",
+            "modalidade": "futebol",
+            "vencedor": "9\u00b0 ANO"
+        },
+        {
+            "equipe1": "1\u00b0 EM",
+            "equipe2": "3\u00b0 EM",
+            "modalidade": "volei",
+            "vencedor": "1\u00b0 EM"
+        },
+        {
+            "equipe1": "2\u00b0 EM",
+            "equipe2": "3\u00b0 EM",
+            "modalidade": "futebol",
+            "vencedor": "3\u00b0 EM"
+        },
+        {
+            "equipe1": "1\u00b0 EM",
+            "equipe2": "2\u00b0 EM",
+            "modalidade": "futebol",
+            "vencedor": "2\u00b0 EM"
+        },
+        {
+            "equipe1": "1\u00b0 EM",
+            "equipe2": "2\u00b0 EM",
+            "modalidade": "futebol",
+            "vencedor": "1\u00b0 EM"
+        },
+        {
+            "equipe1": "3\u00b0 EM",
+            "equipe2": "1\u00b0 EM",
+            "modalidade": "volei",
+            "vencedor": "1\u00b0 EM"
+        }
+    ]
+}

@@ -1,0 +1,146 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUNDO */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #333;
+    padding: 30px;
+}
+
+/* TÍTULO */
+h1 {
+    text-align: center;
+    color: white;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+/* CONTAINER */
+.container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* CARDS (efeito glass) */
+.card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* INPUTS */
+select, input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* BOTÕES */
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #ff512f, #dd2476);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* TABELA */
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* CABEÇALHO */
+th {
+    background: #222;
+    color: white;
+    padding: 12px;
+}
+
+/* LINHAS */
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+/* EFEITO ZEBRA */
+tr:nth-child(even) {
+    background: #f2f2f2;
+}
+
+/* HOVER NA TABELA */
+tr:hover {
+    background: #dfe6e9;
+    transition: 0.2s;
+}
+
+/* 🏆 DESTAQUE TOP 3 */
+tr:nth-child(2) {
+    background: gold;
+    font-weight: bold;
+}
+
+tr:nth-child(3) {
+    background: silver;
+    font-weight: bold;
+}
+
+tr:nth-child(4) {
+    background: #cd7f32;
+    color: white;
+    font-weight: bold;
+}
+
+/* HISTÓRICO */
+p {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 8px 0;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table {
+        font-size: 14px;
+    }
+}
